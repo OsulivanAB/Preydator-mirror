@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.0.12 - 2026-12-02
+
+### Changed
+- Updated for World of Warcraft 12.1.7. No code changes were needed: two full prey hunts in
+  different zones were run start to finish on 12.1.7 with no errors and everything working
+  as expected. Preydator now lists only 12.1.7 as its supported game version.
+
 ## 4.0.11 - 2026-10-25
 
 ### Fixed

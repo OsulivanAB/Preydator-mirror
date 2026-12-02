@@ -1,8 +1,8 @@
-## Interface: 120100, 120105
+## Interface: 120107
 ## Title: Preydator
 ## Notes: Tracks Prey Hunt progress with customizable visuals and sounds.
 ## Author: RagingAltoholic
-## Version: 4.0.11
+## Version: 4.0.12
 ## X-Curse-Project-ID: 1477166
 ## X-Wago-ID: bGoy4q60
 ## X-Website: https://addons.wago.io/addons/preydator

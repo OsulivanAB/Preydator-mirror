@@ -1,5 +1,21 @@
 # Preydator Rewrite — Session Status / Handoff
 
+**Updated 2026-12-02 — 4.0.12, 12.1.7 compatibility release (uncommitted at time of writing).**
+
+- WoW 12.1.7 went live around 2026-12-01; its interface number is `120107` (confirmed from
+  Plumber/Baganator/Syndicator/BugSack/GatherMate2 TOCs; Baganator/Syndicator needed only a
+  TOC bump). `Preydator.toc` now lists `## Interface: 120107` only (`120100`/`120105` dropped
+  at the product owner's request) and `## Version: 4.0.12`.
+- **Live-confirmed by the product owner on 12.1.7:** two full prey hunts in different zones,
+  start to finish, no errors, all behavior correct. BugGrabber showed no Preydator errors on
+  the new client (12.1.7 breakage seen that session was other addons: BetterWardrobe,
+  ManuscriptsJournal, AllTheThings). No code changes. Watch for player reports.
+- **4.0.11 (2026-10-25), shipped before this block existed:** stopped opening
+  `AdventureMapQuestChoiceDialog` from addon code (reward scan + Accept) — another source of
+  the World Assault/timed-map-icon "secret number" taint. See `CHANGELOG.md`.
+- **Still open, deliberately not in 4.0.12:** the `EventRuntime.lua` `isRestrictedInstance()`
+  `== true` latent bug below (one-line `~= nil` fix, needs its own test).
+
 **Updated 2026-10-21 — read this block first. 4.0.10 supersedes the 4.0.9 "RESOLVED" claim
 in the 2026-09-20 block below: that fix was incomplete.**
 
